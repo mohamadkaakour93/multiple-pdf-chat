@@ -1,0 +1,7 @@
+streamlit
+pypdf
+langchain
+langchain-community
+fastembed
+faiss-cpu
+python-dotenv
